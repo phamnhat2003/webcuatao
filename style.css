@@ -1,0 +1,103 @@
+body{
+font-family: Arial;
+margin:0;
+background:#fafafa;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+padding:20px 60px;
+background:white;
+box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav a{
+margin:0 15px;
+text-decoration:none;
+color:#333;
+}
+
+.btn{
+background:#ff424d;
+color:white;
+border:none;
+padding:10px 18px;
+border-radius:20px;
+}
+
+.hero{
+text-align:center;
+padding:120px 20px;
+background:#ff424d;
+color:white;
+}
+
+.start{
+margin-top:20px;
+padding:12px 30px;
+border:none;
+border-radius:30px;
+background:white;
+color:#ff424d;
+font-weight:bold;
+}
+
+.creators{
+padding:60px;
+text-align:center;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:30px;
+margin-top:40px;
+}
+
+.card{
+background:white;
+border-radius:10px;
+padding:20px;
+box-shadow:0 5px 10px rgba(0,0,0,0.1);
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+}
+
+.card button{
+margin-top:10px;
+background:#ff424d;
+border:none;
+color:white;
+padding:8px 20px;
+border-radius:20px;
+}
+
+.pricing{
+background:#f1f1f1;
+padding:60px;
+text-align:center;
+}
+
+.price-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:30px;
+margin-top:40px;
+}
+
+.price-card{
+background:white;
+padding:30px;
+border-radius:10px;
+}
+
+footer{
+text-align:center;
+padding:30px;
+background:#111;
+color:white;
+}
